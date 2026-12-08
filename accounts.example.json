@@ -1,0 +1,19 @@
+{
+  "watchPlayers": ["TenNguoiChoiCanTheoDoi"],
+  "accounts": [
+    {
+      "username": "TenAcc1",
+      "password": "matkhau1",
+      "totemPuller": false,
+      "trapdoor": "auto",
+      "afk": true,
+      "autoStart": true
+    },
+    {
+      "username": "TenAcc2",
+      "password": "matkhau2",
+      "afk": true,
+      "autoStart": false
+    }
+  ]
+}

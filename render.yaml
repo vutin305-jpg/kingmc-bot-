@@ -1,0 +1,21 @@
+# Render Blueprint: bot chạy 24/7 trên gói Free.
+# Mật khẩu KHÔNG ghi ở đây (sync: false = Render sẽ hỏi bạn khi tạo dịch vụ).
+services:
+  - type: web
+    name: kingmc-bot
+    runtime: node
+    plan: free # phải ghi rõ: nếu bỏ trống Render sẽ chọn gói "starter" (tính tiền)
+    region: singapore # gần Việt Nam nhất; không đổi được sau khi tạo
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: false # chỉ deploy khi bạn bấm (mỗi lần deploy bot sẽ ngắt vài chục giây)
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ACCOUNTS_JSON # một dòng JSON, xem accounts.example.json
+        sync: false
+      - key: WATCH_PLAYERS # (tuỳ chọn) tên người chơi cần theo dõi totem, cách nhau bằng dấu phẩy
+        sync: false
+      - key: DASH_KEY # chuỗi ngẫu nhiên dài >= 16 ký tự, là "mật khẩu" của trang điều khiển
+        sync: false

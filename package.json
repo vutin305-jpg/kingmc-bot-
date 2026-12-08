@@ -1,0 +1,21 @@
+{
+  "name": "kingmc-bot",
+  "version": "2.1.0",
+  "description": "Offline-mode Mineflayer bot for kingmc.vn - multi-account, totem puller, web dashboard",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --max-semi-space-size=1 --optimize-for-size bot.js",
+    "prompt": "node --max-semi-space-size=1 --optimize-for-size bot.js --prompt",
+    "test": "node --test --test-force-exit --test-timeout=30000 bot.test.js dashboard.test.js",
+    "test:e2e": "node --test --test-force-exit --test-timeout=60000 bot.e2e.test.js"
+  },
+  "dependencies": {
+    "minecraft-protocol": "^1.68.0",
+    "mineflayer": "^4.39.0",
+    "vec3": "^0.1.10"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

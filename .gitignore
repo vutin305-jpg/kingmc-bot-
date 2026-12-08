@@ -1,0 +1,11 @@
+# KHÔNG đưa các file này lên GitHub (chứa mật khẩu/key)
+accounts.json
+dashboard.key
+.env
+node_modules/
+logs/
+*.log
+bench/
+*.before-*.js
+bot.original.js
+.DS_Store
